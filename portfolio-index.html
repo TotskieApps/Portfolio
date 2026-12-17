@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edison Paracuelles | Python automation and small web tools</title>
+<meta name="description" content="Edison Paracuelles builds small Python and Flask tools, bots, scrapers and automations. Based in Palompon, Leyte, Philippines. Message or email for a fixed price.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none!important}
+:root{--bg:#0f1512;--panel:#17201b;--line:#27352d;--ink:#e9f1ec;--mute:#9bb0a3;--acc:#3ddc84;--acc-ink:#07140c}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Public Sans",system-ui,sans-serif;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.wrap{max-width:720px;margin:0 auto;padding:36px 20px 48px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(36px,10vw,56px);letter-spacing:-.02em}
+h2{font-size:26px;margin-bottom:6px}
+h3{font-size:18px}
+p{margin:0 0 12px}
+a{color:var(--acc)}
+.mute{color:var(--mute)}
+section{margin-top:56px}
+.hero{display:flex;gap:18px;align-items:center;margin-bottom:20px}
+.hero img{width:84px;height:84px;border-radius:50%;border:2px solid var(--acc);object-fit:cover;flex:none}
+.lead{font-size:18px;color:var(--mute);max-width:36em;margin:18px 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--acc);color:var(--acc)}
+.btn.p{background:var(--acc);color:var(--acc-ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.list{display:grid;gap:12px;margin-top:16px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.item p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.item .tag{display:inline-block;margin-top:10px;font-size:13px;color:var(--acc);font-weight:600}
+.feat{border-left:4px solid var(--acc)}
+.rows{margin-top:16px;border-top:1px solid var(--line)}
+.row{padding:12px 0;border-bottom:1px solid var(--line)}
+.row b{font-weight:600}
+.row span{display:block;color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:5px 13px;font-size:14px}
+.cta{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px 22px}
+footer{margin-top:48px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<header>
+  <div class="hero">
+    <img src="https://avatars.githubusercontent.com/u/336979996?s=300&v=4" alt="Photo of Edison Paracuelles" width="84" height="84">
+    <h1>Edison Paracuelles</h1>
+  </div>
+  <p class="lead">I build small Python tools: bots, scrapers, order systems and automations. Based in Palompon, Leyte. I work from my phone and reply fast.</p>
+<p class="lead"><strong>Open to remote, part-time, and gig work.</strong></p>
+  <div class="btns">
+    <a class="btn p" href="https://m.me/TotskieApps">Message me</a>
+<a class="btn" href="Edison_Paracuelles_CV.pdf" target="_blank">Download CV</a>
+    <!-- FIVERR: remove the word hidden and put your Fiverr link in href -->
+    <a class="btn" href="PUT_FIVERR_LINK" hidden>See my Fiverr</a>
+  </div>
+</header>
+
+<section id="services">
+  <h2>What I can do for you</h2>
+  <p class="mute">Tell me the job. I reply with a fixed price before I start.</p>
+  <div class="rows">
+    <div class="row"><b>Clean messy lists</b><span>Fix duplicates, bad formatting and mixed-up columns in your customer or lead lists.</span></div>
+    <div class="row"><b>Connect Google Sheets and Telegram</b><span>New orders or form entries show up in your sheet and your chat.</span></div>
+    <div class="row"><b>Telegram and Discord bots</b><span>Take orders, answer questions, send alerts.</span></div>
+    <div class="row"><b>Scrapers</b><span>Collect titles and prices from web pages into a spreadsheet.</span></div>
+    <div class="row"><b>Small web tools</b><span>A simple Flask page or dashboard for your shop or small business.</span></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Featured projects</h2>
+  <div class="list">
+    <div class="item feat">
+      <h3>Totskie POS</h3>
+      <p>A point-of-sale app for a small store or restaurant. Built with Python and Flask.</p>
+      <a class="tag" href="https://github.com/TotskieApps/Totskie-POS">View code on GitHub</a>
+    </div>
+    <div class="item feat">
+      <h3>Arena ticketing and cash management</h3>
+      <p>A teller system for tickets and cash at an event arena.</p>
+      <span class="tag">Private project. Demo on request.</span>
+    </div>
+    <div class="item feat">
+      <h3>Auto Facebook Reels poster</h3>
+      <p>Automatically posts queued Reels and Page posts using the Facebook Graph API. Built with Python and GitHub Actions, triggered by cron-job.org, with Telegram notifications.</p>
+      <a class="tag" href="https://github.com/TotskieApps/shopee-autopost">View code on GitHub</a>
+    </div>
+    <div class="item feat">
+      <h3>Order webhook API</h3>
+      <p>A small API that receives orders as JSON, checks the data, and saves them to a CSV file. Built with Flask and FastAPI, with 8 automated tests.</p>
+      <a class="tag" href="https://github.com/TotskieApps/api-webhook-practice">View code on GitHub</a>
+    </div>
+    <div class="item feat">
+      <h3>Telegram grocery bot</h3>
+      <p>A bot that takes grocery orders in Telegram.</p>
+      <a class="tag" href="https://github.com/TotskieApps/Telegram-grocery-bot">View code on GitHub</a>
+    </div>
+  </div>
+  <!-- YOUTUBE: remove the word hidden and put your video link in href -->
+  <p style="margin-top:18px" hidden><a href="PUT_YOUTUBE_LINK">Watch the demo video</a></p>
+</section>
+
+<section id="more">
+  <h2>More projects</h2>
+  <div class="rows">
+    <div class="row"><b>Kahera POS</b><span>Sari-sari store POS version.</span></div>
+    <div class="row"><b>Botika POS</b><span>Pharmacy POS version.</span></div>
+    <div class="row"><b>Organizer</b><span>A simple task list.</span></div>
+    <div class="row"><b>Gamefowl Manager</b><span>In development.</span></div>
+    <div class="row"><b>Django orders practice</b><span>Practice project for orders.</span></div>
+    <div class="row"><b>FFmpeg captions</b><span>Adds captions to videos.</span></div>
+    <div class="row"><b>Discord bot</b><span>Small bot project.</span></div>
+    <div class="row"><b><a href="https://github.com/TotskieApps/ecommerce-price-tracker">Books scraper</a></b><span>Collects book titles and prices.</span></div>
+    <div class="row"><b><a href="https://github.com/TotskieApps/lead-list-cleaner">Lead list cleaner</a></b><span>Cleans a messy lead list.</span></div>
+  </div>
+  <p class="mute" style="margin-top:14px">All code is on <a href="https://github.com/TotskieApps">my GitHub</a>.</p>
+</section>
+
+<section id="apps">
+  <h2>Totskie Apps for sale</h2>
+  <p class="mute">Ready-made business tools and custom web apps. Message or email me to ask about pricing and a live demo.</p>
+  <div class="list">
+    <div class="item"><h3>Point-of-sale (POS)</h3><p>For a restaurant, pharmacy or small store.</p></div>
+    <div class="item"><h3>Arena ticketing and cash management</h3><p>For events with ticket sales and cash handling.</p></div>
+  </div>
+  <div class="btns" style="margin-top:18px"><a class="btn p" href="https://m.me/TotskieApps">Ask about an app</a></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="chips">
+    <span>Python</span><span>Flask</span><span>SQLite</span><span>JavaScript</span><span>Bots</span><span>Scraping</span><span>GitHub Actions</span><span>Task automation</span><span>API integration</span><span>Error alerts</span><span>Git</span><span>Django</span><span>FastAPI</span><span>pytest</span><span>Webhooks</span><span>BeautifulSoup</span><span>FFmpeg</span><span>PWA</span><span>Android and Termux</span><span>CapCut</span>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I'm Ed, a self-taught developer based in Palompon, Leyte. I build practical tools, web apps, and automations using Python and Termux to solve real problems for small shops, creators, and online businesses.</p>
+  <p class="mute">I speak Bisaya and English.</p>
+</section>
+
+<section id="contact">
+  <div class="cta">
+    <h2>Have a small job?</h2>
+    <p class="mute">Tell me what needs cleaning, connecting or building. I will reply with a fixed price before I start.</p>
+    <div class="btns">
+      <a class="btn p" href="https://m.me/TotskieApps">Message me</a>
+      <a class="btn" href="mailto:edisonparacuelles01@gmail.com">Email me</a>
+    </div>
+  </div>
+</section>
+
+<footer>Edison Paracuelles, Palompon, Leyte, Philippines</footer>
+
+</main>
+</body>
+</html>
